@@ -2,8 +2,6 @@
 Example workflow demonstrating the complete pipeline
 for pneumonia detection using YOLOv8n-cls
 """
-import os
-from pathlib import Path
 
 
 def print_step(step_number, description):

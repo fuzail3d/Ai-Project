@@ -5,7 +5,6 @@ import os
 import argparse
 import yaml
 from ultralytics import YOLO
-from pathlib import Path
 
 
 def load_config(config_path='config.yaml'):
