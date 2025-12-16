@@ -1,0 +1,14 @@
+{
+  "recall_macro": 0.8542735042735043,
+  "f1_macro": 0.873563657186486,
+  "specificity_macro": 0.8542735042735043,
+  "specificity_per_class": {
+    "0": 0.9948717948717949,
+    "1": 0.7136752136752137
+  },
+  "class_names": [
+    "NORMAL",
+    "PNEUMONIA"
+  ],
+  "num_samples": 624
+}

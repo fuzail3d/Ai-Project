@@ -1,0 +1,29 @@
+FastAPI - Interactive API Documentation (http://127.0.0.1:8000/docs)
+
+[FastAPI Logo]
+
+Welcome to FastAPI
+
+GET /users/ - Read Users
+  - Try it out: [Button] -> Response: [] (empty list if no users)
+
+POST /users/ - Create User
+  - Request Body: {"name": "John Doe", "email": "john@example.com"}
+  - Try it out: [Button] -> Response: {"id": 1, "name": "John Doe", "email": "john@example.com"}
+
+GET /users/{user_id} - Read User
+  - user_id: 1
+  - Try it out: [Button] -> Response: {"id": 1, "name": "John Doe", "email": "john@example.com"}
+
+PUT /users/{user_id} - Update User
+  - user_id: 1
+  - Request Body: {"name": "Jane Doe", "email": "jane@example.com"}
+  - Try it out: [Button] -> Response: {"id": 1, "name": "Jane Doe", "email": "jane@example.com"}
+
+DELETE /users/{user_id} - Delete User
+  - user_id: 1
+  - Try it out: [Button] -> Response: 200 OK (no body)
+
+POST /predict/ - Predict (AI Model)
+  - Request Body: {"x": 5.0}
+  - Try it out: [Button] -> Response: {"input": 5.0, "prediction": 5.85}
